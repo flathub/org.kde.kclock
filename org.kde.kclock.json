@@ -60,8 +60,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kclock-26.08.3.tar.xz",
-                    "sha256": "c3d16e7b105bc25f8d277c686dbff272c756b363a8da50d555e895f80d182c2b",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kclock-26.12.0.tar.xz",
+                    "sha256": "b46fc77a9dda69aa41086ecd79d3a7f25daba110a20d73f124384a66c2084c78",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 241420,
