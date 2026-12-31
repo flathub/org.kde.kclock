@@ -13,6 +13,7 @@
         "--device=dri",
         "--talk-name=org.freedesktop.Notifications",
         "--talk-name=org.kde.Solid.PowerManagement",
+        "--talk-name=org.kde.StatusNotifierWatcher",
         "--own-name=org.kde.kclockd"
     ],
     "cleanup": [
